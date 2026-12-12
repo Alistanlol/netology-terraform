@@ -1,4 +1,4 @@
-1. 
+1. [terraform --version.](01.png)
 
 2. Можно хранить в personal.auto.tfvars
 
