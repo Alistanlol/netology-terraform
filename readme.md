@@ -46,10 +46,11 @@ resource "docker_container" "nginx" {
   }
 }
 ```
-6. [docker ps -a](02.png)
+6. [docker ps -a](03.png)
 -auto-approve может быть полезен в автоматизациях и CI/CD, скрипты, ansible, экономия времени в тестовых контурах.
 Опасность в случайном удалении данных, неоторые параметры при изменении не обновляют, а полностью пересоздают ресурс. Перетирание ручных изменений.
-7. [terraform destroy](03.png)
+7. [terraform destroy](04.png)
+[result](05.png)
 
-Образ не удалён из-за keep_locally = true в коде
-
+8. Образ не удалён из-за keep_locally = true в коде
+[docs](06.png)
