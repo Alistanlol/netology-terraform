@@ -1,4 +1,4 @@
-1. [terraform --version.](01.png)
+1. [terraform --version.](00.png)
 
 2. Можно хранить в personal.auto.tfvars
 
@@ -8,7 +8,7 @@
 ```
 
 4. нет имени ресурса, имя начинается с цифры, ссылка на несуществующее имя, FAKE и resulT (опечатки)
-5. [docker ps -a](02.png)
+5. [docker ps -a](01.png)
 ```
 terraform {
   required_providers {
